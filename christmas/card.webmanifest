@@ -1,0 +1,17 @@
+{
+  "name": "Lecesnes Christmas Card",
+  "short_name": "Lecesnes Christmas",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#122920",
+  "theme_color": "#122920",
+  "icons": [
+    {
+      "src": "card-app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
